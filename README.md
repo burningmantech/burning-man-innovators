@@ -1,6 +1,12 @@
 # Burning Man Innovators
-Use the issues in this repo for feature requests and bug reports relating to datasets and apis provided at https://innovate.burningman.org
 
-For more discussion join the [Burning Man Innovators Discussion](https://groups.google.com/a/burningman.org/forum/#!forum/bman-innovators-list)
+We've temporarily closed issue submission via this repo.
 
-For information about the API goto https://api.burningman.org
+To submit any feature requests and bug reports relating to datasets and APIs provided at [https://innovate.burningman.org](https://innovate.burningman.org), you can do the following:
+
+- email [innovate@burningman.org](mailto:innovate@burningman.org)
+- send an email to the [Burning Man Innovators Discussion list](https://groups.google.com/a/burningman.org/forum/#!forum/bman-innovators-list)
+- post in the [Burning Man Innovators Discord server](https://discord.gg/GPVQ2teDfM)
+
+For information about the API, go to [https://api.burningman.org](https://api.burningman.org)
+For ingformation about available datasets, go to [https://innovate.burningman.org/datasets-page/](https://innovate.burningman.org/datasets-page/)
