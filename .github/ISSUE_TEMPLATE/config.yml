@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Issue submission is temporarily closed
+    url: https://innovate.burningman.org
+    about: Send feature requests and bug reports for Innovate datasets and APIs to innovate@burningman.org, or use one of the options below.
+  - name: Burning Man Innovators Discussion list
+    url: https://groups.google.com/a/burningman.org/g/bman-innovators-list
+    about: Email the list with feature requests and bug reports.
+  - name: Burning Man Innovators Discord server
+    url: https://discord.gg/GPVQ2teDfM
+    about: Post feature requests and bug reports in the Discord.
+  - name: API documentation
+    url: https://api.burningman.org
+    about: Information about the Burning Man API.
+  - name: Available datasets
+    url: https://innovate.burningman.org/datasets-page/
+    about: Information about the datasets on Innovate.
